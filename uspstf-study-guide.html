@@ -6,9 +6,7 @@
 <title>USPSTF A &amp; B Recommendations — MedRise Mentors</title>
 <link rel="icon" href="/favicon-v2.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32x32-v2.png" sizes="32x32" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,300..700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfair-normal-latin.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/sourceserif-normal-latin.woff2" crossorigin><style>@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500 900;font-display:swap;src:url(/assets/fonts/playfair-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Playfair Display';font-style:normal;font-weight:500 900;font-display:swap;src:url(/assets/fonts/playfair-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500 700;font-display:swap;src:url(/assets/fonts/playfair-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500 700;font-display:swap;src:url(/assets/fonts/playfair-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fonts/sourceserif-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:300 700;font-display:swap;src:url(/assets/fonts/sourceserif-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/sourceserif-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/sourceserif-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}</style>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
@@ -74,7 +72,7 @@ p{margin:0}
 .brand-text-wrap{display:flex;flex-direction:column;line-height:1}
 .brand-name{font-family:"Playfair Display",serif;font-weight:800;font-size:1.3rem;color:var(--forest);letter-spacing:-.02em}
 .brand-name .nm-rise{color:var(--lime-deep)}
-.brand-sub{font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.34em;text-transform:uppercase;color:var(--lime-deep);margin-top:.15rem;padding-left:.1rem}
+.brand-sub{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.76rem;letter-spacing:.34em;text-transform:uppercase;color:var(--lime-deep);margin-top:.15rem;padding-left:.1rem}
 
 /* ── HERO BAND ── */
 .hero{
@@ -87,7 +85,7 @@ p{margin:0}
   margin-inline:auto;
 }
 .hero-eyebrow{
-  font-family:"IBM Plex Mono",monospace;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   font-size:.88rem;letter-spacing:.2em;text-transform:uppercase;
   color:var(--lime);font-weight:500;
   display:inline-flex;align-items:center;gap:.6rem;
@@ -111,7 +109,7 @@ p{margin:0}
 .hbadge{
   display:inline-flex;align-items:center;gap:.45rem;
   padding:.32rem .85rem;border-radius:var(--r-pill);
-  font-family:"IBM Plex Mono",monospace;font-size:.88rem;font-weight:500;letter-spacing:.03em;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.88rem;font-weight:500;letter-spacing:.03em;
 }
 .hbadge-a{background:var(--lime-wash);color:var(--forest-deep)}
 .hbadge-b{background:rgba(124,185,74,.2);border:1px solid rgba(124,185,74,.4);color:var(--lime)}
@@ -133,7 +131,7 @@ p{margin:0}
 .tabs::-webkit-scrollbar{display:none}
 .tab-btn{
   padding:.5rem .95rem;
-  font-family:"IBM Plex Mono",monospace;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   font-size:.88rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;
   color:var(--muted);background:none;border:none;
   border-bottom:2.5px solid transparent;cursor:pointer;white-space:nowrap;
@@ -158,7 +156,7 @@ p{margin:0}
 .chip{
   padding:.32rem .85rem;border:1.5px solid var(--line);
   border-radius:var(--r-pill);
-  font-family:"IBM Plex Mono",monospace;font-size:.85rem;font-weight:500;letter-spacing:.03em;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.85rem;font-weight:500;letter-spacing:.03em;
   background:var(--paper-card);color:var(--muted);cursor:pointer;
   transition:all .15s;white-space:nowrap;
 }
@@ -167,13 +165,13 @@ p{margin:0}
 .chip.ona{background:var(--forest);border-color:var(--forest);color:#fff}
 .chip.onb{background:var(--lime-deep);border-color:var(--lime-deep);color:#fff}
 
-.rc{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.88rem;color:var(--muted-2);white-space:nowrap}
+.rc{margin-left:auto;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.88rem;color:var(--muted-2);white-space:nowrap}
 .rc b{color:var(--forest);font-weight:600}
 
 /* ── MAIN / GRID ── */
 .main{width:min(var(--maxw),100% - 2.5rem);margin:0 auto;padding:2rem 0 4rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
-.empty{text-align:center;padding:4rem 1rem;color:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:1.04rem}
+.empty{text-align:center;padding:4rem 1rem;color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1.04rem}
 
 /* ── CARDS ── */
 .card{
@@ -191,13 +189,13 @@ p{margin:0}
 .gd{
   width:30px;height:30px;border-radius:50%;
   display:flex;align-items:center;justify-content:center;
-  font-family:"IBM Plex Mono",monospace;font-size:.98rem;font-weight:600;flex-shrink:0;margin-top:.1rem;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.98rem;font-weight:600;flex-shrink:0;margin-top:.1rem;
 }
 .gA{background:var(--ga-l);color:var(--ga)}
 .gB{background:var(--gb-l);color:var(--gb)}
 .ctitle{font-family:"Playfair Display",serif;font-size:1.22rem;font-weight:700;color:var(--forest);line-height:1.25;padding-top:.1rem}
 .cpop{
-  font-family:"IBM Plex Mono",monospace;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   font-size:.85rem;color:var(--muted-2);line-height:1.45;margin-bottom:.75rem;
   letter-spacing:.01em;
 }
@@ -206,27 +204,27 @@ p{margin:0}
   padding:.55rem .8rem;margin-bottom:.7rem;
   border-left:3px solid var(--lime);
 }
-.kl{font-family:"IBM Plex Mono",monospace;font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:var(--lime-deep);font-weight:600;margin-bottom:.2rem}
+.kl{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;color:var(--lime-deep);font-weight:600;margin-bottom:.2rem}
 .kv{font-size:1.07rem;color:var(--forest-deep);line-height:1.45;font-weight:400}
 .tags{display:flex;flex-wrap:wrap;gap:.32rem;padding:0 1.25rem .85rem}
-.tag{padding:.18rem .52rem;border-radius:var(--r-pill);font-family:"IBM Plex Mono",monospace;font-size:.76rem;font-weight:500;letter-spacing:.04em}
+.tag{padding:.18rem .52rem;border-radius:var(--r-pill);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.76rem;font-weight:500;letter-spacing:.04em}
 .eh{
-  font-family:"IBM Plex Mono",monospace;font-size:.79rem;color:var(--muted-2);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.79rem;color:var(--muted-2);
   text-align:right;padding:.35rem 1.25rem .45rem;
 }
 .det{display:none;border-top:1px solid var(--line);padding:1.05rem 1.25rem 1.15rem;background:var(--sage-2)}
 .det.open{display:block}
 .dl{margin-bottom:.9rem}
-.dll{font-family:"IBM Plex Mono",monospace;font-size:.77rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.3rem;font-weight:500}
+.dll{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.77rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:.3rem;font-weight:500}
 .dlt{font-size:1.1rem;color:var(--muted);line-height:1.65}
 .pearl{
   background:var(--gold-l);border:1px solid rgba(138,96,0,.2);
   border-radius:var(--r-sm);padding:.7rem .9rem;
   font-size:1.07rem;color:var(--forest-deep);line-height:1.6;
 }
-.plbl{font-family:"IBM Plex Mono",monospace;font-size:.76rem;font-weight:600;letter-spacing:.06em;color:var(--gold);display:block;margin-bottom:.3rem;text-transform:uppercase}
+.plbl{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.76rem;font-weight:600;letter-spacing:.06em;color:var(--gold);display:block;margin-bottom:.3rem;text-transform:uppercase}
 .dtag{
-  display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.76rem;
+  display:inline-block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.76rem;
   color:var(--muted-2);background:var(--paper);border:1px solid var(--line);
   border-radius:var(--r-sm);padding:.13rem .52rem;margin-top:.6rem;
 }
@@ -236,29 +234,29 @@ p{margin:0}
 .ab-header{display:flex;align-items:center;gap:1rem;padding:1rem 1.35rem;background:linear-gradient(135deg,var(--forest-deep),var(--forest));cursor:pointer;user-select:none}
 .ab-header:hover{filter:brightness(1.08)}
 .ab-age{font-family:"Playfair Display",serif;font-size:1.2rem;font-weight:800;color:#fff;line-height:1.1}
-.ab-sub{font-family:"IBM Plex Mono",monospace;font-size:.84rem;letter-spacing:.1em;color:rgba(255,255,255,.55);text-transform:uppercase;margin-top:.2rem}
-.ab-count{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.85rem;background:rgba(124,185,74,.22);border:1px solid rgba(124,185,74,.4);color:var(--lime);padding:.25rem .75rem;border-radius:var(--r-pill);flex-shrink:0;white-space:nowrap}
-.ab-toggle{font-family:"IBM Plex Mono",monospace;font-size:1.1rem;color:rgba(255,255,255,.5);flex-shrink:0;width:20px;text-align:center}
+.ab-sub{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.84rem;letter-spacing:.1em;color:rgba(255,255,255,.55);text-transform:uppercase;margin-top:.2rem}
+.ab-count{margin-left:auto;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.85rem;background:rgba(124,185,74,.22);border:1px solid rgba(124,185,74,.4);color:var(--lime);padding:.25rem .75rem;border-radius:var(--r-pill);flex-shrink:0;white-space:nowrap}
+.ab-toggle{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1.1rem;color:rgba(255,255,255,.5);flex-shrink:0;width:20px;text-align:center}
 .ab-body{display:none;padding:1.1rem 1.35rem 1.35rem;border-top:1px solid var(--line)}
 .ab-body.open{display:block}
 .ab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:.75rem}
 .ab-item{background:var(--paper-card);border:1px solid var(--line-soft);border-radius:10px;padding:.65rem .9rem;display:flex;align-items:flex-start;gap:.6rem;transition:box-shadow .15s}
 .ab-item:hover{box-shadow:0 2px 8px rgba(16,38,27,.08)}
-.ab-gd{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"IBM Plex Mono",monospace;font-size:.83rem;font-weight:700;flex-shrink:0;margin-top:.05rem}
+.ab-gd{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.83rem;font-weight:700;flex-shrink:0;margin-top:.05rem}
 .ab-gA{background:var(--ga-l);color:var(--ga)}
 .ab-gB{background:var(--gb-l);color:var(--gb)}
 .ab-header-main{display:flex;align-items:flex-start;gap:.75rem;flex:1;min-width:0}
 .ab-icon{font-size:1.5rem;flex-shrink:0;margin-top:.1rem;line-height:1}
-.ab-context{font-family:"IBM Plex Mono",monospace;font-size:.86rem;color:rgba(255,255,255,.55);margin-top:.25rem;line-height:1.4;max-width:500px}
+.ab-context{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.86rem;color:rgba(255,255,255,.55);margin-top:.25rem;line-height:1.4;max-width:500px}
 .ab-section{margin-bottom:1.1rem}
 .ab-section:last-child{margin-bottom:0}
-.ab-cat-label{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.84rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.25rem .7rem;border-radius:var(--r-pill);margin-bottom:.6rem}
+.ab-cat-label{display:inline-block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.84rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:.25rem .7rem;border-radius:var(--r-pill);margin-bottom:.6rem}
 .ab-info{}
 .ab-topic{font-family:"Playfair Display",serif;font-size:1.18rem;font-weight:700;color:var(--forest);line-height:1.2;margin-bottom:.2rem}
 .ab-key{font-family:"Source Serif 4",Georgia,serif;font-size:1rem;color:var(--muted);line-height:1.5}
-.ab-note{font-family:"IBM Plex Mono",monospace;font-size:.84rem;background:var(--lime-wash);border-radius:4px;padding:.15rem .4rem;color:var(--lime-deep);margin-top:.3rem;display:inline-block}
+.ab-note{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.84rem;background:var(--lime-wash);border-radius:4px;padding:.15rem .4rem;color:var(--lime-deep);margin-top:.3rem;display:inline-block}
 .age-intro{margin-bottom:1.4rem;padding:.9rem 1.25rem;background:var(--lime-wash);border:1px solid var(--line);border-radius:var(--r);border-left:4px solid var(--lime)}
-.age-intro p{font-family:"IBM Plex Mono",monospace;font-size:.95rem;color:var(--forest-deep);line-height:1.65}
+.age-intro p{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.95rem;color:var(--forest-deep);line-height:1.65}
 .age-intro strong{color:var(--forest)}
 
 /* ── FLOWCHARTS ── */
@@ -266,7 +264,7 @@ p{margin:0}
 .fc{background:var(--paper-card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-1)}
 .fh{padding:.9rem 1.3rem;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:.75rem;background:var(--sage-2)}
 .fh h3{font-family:"Playfair Display",serif;font-size:1.28rem;font-weight:800;color:var(--forest);flex:1;line-height:1.2;letter-spacing:-.02em}
-.fh-grade{font-family:"IBM Plex Mono",monospace;font-size:.79rem;font-weight:700;padding:.25rem .65rem;border-radius:var(--r-pill);letter-spacing:.04em;flex-shrink:0}
+.fh-grade{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.79rem;font-weight:700;padding:.25rem .65rem;border-radius:var(--r-pill);letter-spacing:.04em;flex-shrink:0}
 .fb{padding:1.25rem}
 /* HTML flowchart nodes */
 .hflow{display:flex;flex-direction:column;align-items:center;gap:0;padding:.5rem 1rem}
@@ -311,26 +309,26 @@ p{margin:0}
 .qt-wrap{margin-top:2.5rem}
 .qth{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-bottom:.8rem}
 .qth h3{font-family:"Playfair Display",serif;font-size:1.25rem;font-weight:800;color:var(--forest)}
-.qth span{font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--muted-2)}
+.qth span{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.85rem;color:var(--muted-2)}
 .qt{width:100%;border-collapse:collapse;background:var(--paper-card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh-1)}
-.qt thead th{background:var(--forest);color:#fff;padding:.6rem 1rem;text-align:left;font-family:"IBM Plex Mono",monospace;font-size:.88rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.qt thead th{background:var(--forest);color:#fff;padding:.6rem 1rem;text-align:left;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.88rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
 .qt tbody tr{border-top:1px solid var(--line-soft)}
 .qt tbody tr:hover{background:var(--sage)}
 .qt td{padding:.55rem 1rem;vertical-align:top}
 .qt td:first-child{font-family:"Playfair Display",serif;font-size:1.07rem;font-weight:700;color:var(--forest);white-space:nowrap}
 .qt td:nth-child(2){font-size:.98rem;color:var(--muted);line-height:1.45}
-.qt td:last-child{text-align:center;font-family:"IBM Plex Mono",monospace;font-size:.92rem;font-weight:700;width:40px}
+.qt td:last-child{text-align:center;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.92rem;font-weight:700;width:40px}
 .ga-td{color:var(--ga)}.gb-td{color:var(--gb)}
 
 /* ── FOOTER ── */
 .footer{background:var(--forest-deep);color:rgba(196,211,194,.75);padding:clamp(2.5rem,5vw,4rem) 0}
 .footer-inner{width:min(var(--maxw),100% - 2.5rem);margin-inline:auto;display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;flex-wrap:wrap}
 .footer-brand img{height:32px;width:auto;filter:brightness(0) invert(1);opacity:.7;margin-bottom:.6rem}
-.footer-brand p{font-family:"IBM Plex Mono",monospace;font-size:.88rem;letter-spacing:.03em;line-height:1.55}
-.footer-note{font-family:"IBM Plex Mono",monospace;font-size:.85rem;line-height:1.6;max-width:38ch}
+.footer-brand p{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.88rem;letter-spacing:.03em;line-height:1.55}
+.footer-note{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.85rem;line-height:1.6;max-width:38ch}
 .footer-note a{color:var(--lime);text-decoration:underline;text-decoration-color:rgba(124,185,74,.4)}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:2rem;padding-top:1.5rem}
-.footer-bottom p{font-family:"IBM Plex Mono",monospace;font-size:.83rem;color:rgba(196,211,194,.45);letter-spacing:.03em}
+.footer-bottom p{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:.83rem;color:rgba(196,211,194,.45);letter-spacing:.03em}
 
 @media(max-width:640px){
   .tb-inner{gap:.45rem}
@@ -361,7 +359,7 @@ p{margin:0}
         <span class="brand-sub">Peer mentorship</span>
       </div>
     </a>
-    <a href="resources.html#med-students" style="font-family:'IBM Plex Mono',monospace;font-size:.98rem;color:var(--muted);letter-spacing:.02em;">&#8592; All Resources</a>
+    <a href="resources.html#med-students" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:.98rem;color:var(--muted);letter-spacing:.02em;">&#8592; All Resources</a>
   </nav>
 </header>
 
