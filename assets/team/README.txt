@@ -8,9 +8,9 @@ square), and ~600x600px or larger keeps them sharp.
 Anyone without a file here keeps their colored initials box — no problem.
 
 Executive team:
-  devin-bocook.jpg       Devin Bocook       (Founder & President)
-  sehrab-bagha.jpg       Sehrab Bagha       (Cofounder & Vice President)
-  bennett-arza.jpg       Bennett Arza       (Cofounder & Vice President)
+  devin-bocook.jpg       Devin Bocook       (President)
+  sehrab-bagha.jpg       Sehrab Bagha       (Vice President)
+  bennett-arza.jpg       Bennett Arza       (Vice President)
   samuel-benson.jpg      Samuel Benson      (Secretary)
   carlie-arlinghaus.jpg  Carlie Arlinghaus  (Chair of Data Analysis)
   ardelan-oray.jpg       Ardelan Oray       (Social Media Director)
